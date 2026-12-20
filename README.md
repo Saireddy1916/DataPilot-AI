@@ -1,6 +1,6 @@
 <div align="center">
 
-# Enterprise RAG
+# DataPilot
 
 ### Agentic AI-Powered Data Analytics & Business Intelligence Platform
 
